@@ -1,0 +1,63 @@
+* {
+    font-family: Arial, 'comic sans'
+}
+body {
+    background-color:aquamarine
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(21, 37, 182);
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+#titulo {
+    margin-bottom: -5px;
+    text-align: center;
+    color: white;
+}
+#wow {
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    cursor: default;
+    user-select: none;
+}
+#mensagem {
+    display:flex;
+    justify-content:flex-start;
+    align-items: center;
+}
+#mensagem, #nome {
+    color: rgb(217, 255, 0)
+}
+#textoMensagem {
+    background-color: black;
+    color: rgb(255, 255, 255)
+}
+#caixinhaowo {
+    margin-top: 10px;
+    margin-left: 1500%;
+}
+#enviar {
+    padding: 15px;
+    color: blue;
+    background-color: lightgreen
+}
+#resposta {
+    margin-top: 20px;
+    color: white;
+}
+#wowie {
+    display: flex;
+    justify-content: flex-end;
+    margin-left: 40%;
+    color: white
+}
+#textoMensagem {
+    resize: none;
+    overflow-y: hidden;
+}
